@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38dffbcd4a5c34c4ca08732bfe7d2999, type: 3}
+  m_Name: Patrol Action
+  m_EditorClassIdentifier: Assembly-CSharp::PatrolAction
+  targets:
+  - {fileID: 0}
+  - {fileID: 2431291446629366295, guid: dbcacce62f3e9e14b8dc9512e6db988d, type: 3}
+  - {fileID: 2431291446629366295, guid: dbcacce62f3e9e14b8dc9512e6db988d, type: 3}
+  curretTarget: 1
+  NPC: {fileID: 0}
+  reachThreshold: 0.2
+  patrolSpeed: 3
